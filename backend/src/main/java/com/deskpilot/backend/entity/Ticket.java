@@ -43,7 +43,7 @@ public class Ticket {
     @Column(name = "updated_at", nullable = false)
     private OffsetDateTime updatedAt;
 
-    protected Ticket() {
+    public Ticket() {
     }
 
     // Getters and Setters
